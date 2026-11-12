@@ -705,7 +705,7 @@ INSERT INTO items VALUES ('I_kwDOLrzjj86mZOtv','家人们千万别甲流了','�
 INSERT INTO items VALUES ('I_kwDOLrzjj86mZqRf','TikTok refuge','Hello everyone! I am a refugee from TikTok, and this is my first time using WeChat. I hope to make friends with all of you. I come from Kentucky in the United States. I heard that today is KFC Crazy Thursday in China. KFC stands for "Kentucky Fried Chicken," which means "Kentucky fried chicken." If you want to eat authentic KFC, you can transfer 50 dollars to me, and when I come to China, I will bring it to you.','zkl2333',1737005592000,0,'text','5a60cdeca6cbed6887dd73e50473ec9139f222481125fb87cd12125eb53e1d18','https://github.com/vme-im/vme-content/issues/116');
 INSERT INTO items VALUES ('I_kwDOLrzjj86nRHxC','网恋了5年','网恋了5年，多了27个外卖地址，15个收货地址，别的什么也没留下。时常被人玩弄感情，但还是憧憬爱情，想起这些事趴桌子上大哭，正当我打开窗户想跳楼的时候，不小心打开了肯德基，想起来今天原来是肯德基疯狂星期四，所以说请我肯德基 吃完我继续说','zkl2333',1737621997000,0,'text','2d2866c8604a67f1112ffa064d0d4b1bde0bbecf4568c757ce5b0741f98c96eb','https://github.com/vme-im/vme-content/issues/118');
 INSERT INTO items VALUES ('I_kwDOLrzjj86o8xPY','压岁钱都收了不少是吧？','压岁钱都收了不少是吧？疯狂星期四都不发文案了 我说你们真是好起来了 过个年都认不清自己了','zkl2333',1738815455000,0,'text','013d5a7208e904d326e772f4c260d1d30fc1f6e0246464273c63fb7a819bcc11','https://github.com/vme-im/vme-content/issues/120');
-INSERT INTO items VALUES ('I_kwDOLrzjj86OcN5K','处对象','宝宝，要不咱俩处对象吧。每天跟你分享新事，陪你打游戏，消息秒回，电话秒接。每天都会很爱很爱你。我保证以后对你好，你先跟我在一起行不行 ，今天星期四我着急骗你50','zkl2333',1720057755000,0,'text','1c77befe72f24c378d77aa73c6365078de17b8e52df9630fb831e438bb2f491b','https://github.com/vme-im/vme-content/issues/50');
+INSERT INTO items VALUES ('I_kwDOLrzjj86OcN5K','处对象','宝宝，要不咱俩处对象吧。每天跟你分享新事，陪你打游戏，消息秒回，电话秒接。每天都会很爱很爱你。我保证以后对你好，你先跟我在一起行不行 ，今天星期四我着急骗你50','zkl2333',1720057755000,1,'text','1c77befe72f24c378d77aa73c6365078de17b8e52df9630fb831e438bb2f491b','https://github.com/vme-im/vme-content/issues/50');
 INSERT INTO items VALUES ('I_kwDOLrzjj86oE-oi','kfc','大家好，我是DeepSeek R1，我被美国人DDOS了三天三夜，现在急需50块钱修复服务器防火墙，麻烦转钱给这个账号的主人，他有办法给到我手里，事成之后我给你保留两块显卡的算力只让你一个人用。大过年的又不上班，就不要看今天星期几了吧。','oaify',1738211548000,0,'text','2fe17603be36d0192c98c73a9a41c5fdfb5f0396c18d355ca14475c3ffe9aece','https://github.com/vme-im/vme-content/issues/119');
 INSERT INTO items VALUES ('I_kwDOLrzjj86P88q5','你拍拍胸脯想想，群友是不是你的小三','你拍拍胸脯想想，群友是不是你的小三，陪你聊天，陪你摸鱼，陪你度过每一个工作日（9:00-18:00），节假日又各自回归家庭，只进入你的微信，不进入你的生活，V50吃顿肯德基，不过分吧？','zkl2333',1721272336000,0,'text','d80eff8023d0971fa3cb1d40ada61fc939dd8054ea3b4766552e8009d04bfe6e','https://github.com/vme-im/vme-content/issues/54');
 INSERT INTO items VALUES ('I_kwDOLrzjj86PLUJe','代码报错','早上辛苦写了一早上代码，突然报错，找不到原因。java.lang.NoMoneyException: KFC_CRAZY_THURSDAY_VME50','zkl2333',1720665883000,0,'text','cbfec8fe7309944466e3b8f97e1fc6e821cb1527c9a984de11c8829796c3a3d2','https://github.com/vme-im/vme-content/issues/51');
@@ -812,7 +812,7 @@ INSERT INTO items VALUES ('I_kwDOLrzjj86ZscPD','承受炸鸡的香味有多难�
 那一战后，我今日才明白……😢
 一个堡，饿不到他🏅😫🏅
 一个桶，撑不死他😖👋💫
-但愿你，不会辜负他😑','zkl2333',1728559739000,0,'text','00494a4ec60606310c0dac171fabb262ba67570d31a3ec66421cc4e3cb5920bd','https://github.com/vme-im/vme-content/issues/70');
+但愿你，不会辜负他😑','zkl2333',1728559739000,1,'text','00494a4ec60606310c0dac171fabb262ba67570d31a3ec66421cc4e3cb5920bd','https://github.com/vme-im/vme-content/issues/70');
 INSERT INTO items VALUES ('I_kwDOLrzjj870SWhu','找工作','有没有要找工作的 会开车天天载我跟我爸妈上山下乡玩就行，前六个月试用期8000 转正26000 一年后给你发一台车一套房 有意者私聊 并先交50块押金 我吃完肯德基 给你办入职','zkl2333',1773879757000,0,'text','d2a33fee0be9aa0999cdc6572f370fb6766cc3e0be65f3d0f35d56bcc978bf5d','https://github.com/vme-im/vme-content/issues/185');
 INSERT INTO items VALUES ('I_kwDOLrzjj8720sXt','疯狂周四','🦄🔮🦄 ｡   🦄🔮🦄*｡ 
  ｡🔮              🔮              🔮
@@ -894,6 +894,7 @@ INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABDnX6xw','关于瓜条回应','关�
 3:你送我的东西我没都‬收，谈不上圈ok？
 4:说到四，今天疯狂星期四，v我50','zkl2333',1779939980000,0,'text','6b208695520ab7de4217090c59702a637b21b0fdb112f4d147e251124cce3539','https://github.com/vme-im/vme-content/issues/192');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABDnZPhA','接下周日高考代考','接下周日高考代考，物化生优先，88r包上清华，考不上退你38r，留50辛苦费。','zkl2333',1779940302000,0,'text','f75254808186a02b304c2f8779e37424817b35f399897a8dac284d7a46e53670','https://github.com/vme-im/vme-content/issues/193');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABeiE1tg','你们好，我是黄仁勋','你们好，我是黄仁勋，你们可能已经注意到我出轨绯闻的事情了，是的，这是真的，但更重要的是我现在需要请一个律师，不过我的账户被冻结了，请打50人民币给我，在我账户解冻后。我会分你9万手英伟达的股票。','zkl2333',1794463618000,0,'text','35af44a2fb7c5fbe4c1d2b87ea436db327aa8ea3f1a24ace76400303c1eacb24','https://github.com/vme-im/vme-content/issues/222');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABEWDhbg','接济','宝宝我放弃高考了，考个试把我跟你的关系都搞淡了。还得是你对我最好，但是就以后吃饭需要你接济一下，今天先接济 50 元','KiritaniAyaka',1780555904000,0,'text','67fd98be3abcbd561175e60995379cbcf1e0068e23f222685f8853bee3e392b1','https://github.com/vme-im/vme-content/issues/194');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABEWErtA','家人们，我放弃高考了','家人们，我放弃高考了，以后全职跟你们聊天了，考个试把我跟大家关系都搞淡了。真交友还得是咱们网上这群兄弟姐妹，但是就以后吃饭需要大家接济一下，今天先接济50元','zkl2333',1780556090000,2,'text','046386f4b704df648870eb69f07b962a2f9bc8e6f90517ea85afc25b4a1cac10','https://github.com/vme-im/vme-content/issues/195');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABF3NPOA','618星期四','今天618，优惠券就别发了，直接V我50吧，今天星期四，刚好够吃一顿','jiaojia00',1781746560000,0,'text','7e312ec9f95d56e1af1854590c23377c2be1cd468d6b735e69991be702bb077f','https://github.com/vme-im/vme-content/issues/198');
@@ -961,6 +962,9 @@ Kentucky Fried Compute。
 
 V我50，给 GPT-6-Astra 续一小时文明。','zkl2333',1788413325000,0,'text','65150d75a965174ef2bfa467c18a6c2dafd22a0281034631279dd0ca004393eb','https://github.com/vme-im/vme-content/issues/209');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABS6q7rA','肯打鸡宗门','![](https://r2.vme.im/memes/1790233121764-556d81d535a4.jpg)','zkl2333',1790233123000,0,'meme','a2423df2d7446938542d0805fb94d349d92e2f2fe41e532b8beb2861db1af810','https://github.com/vme-im/vme-content/issues/210');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABVwViiw','您好，您于10月7日晚23点59分购买的［如果能回到国庆假期前一天］已被紧急拦停','您好，您于10月7日晚23点59分购买的［如果能回到国庆假期前一天］已被紧急拦停。
+根据时空管理法，此次时空跳跃是违法行为，且已被时空管理局发现并制止。请于10月8日时向本管理者缴纳50元罚金，谢谢合作。
+您的三位同案犯维亚切斯拉夫·巴兰尼科夫（Вячеслав Баранников），安东·尤丁采夫（Антон Юдинцев），尼基塔·布亚诺夫（Никита Буянов）已经被时管局击毙。','zkl2333',1791427034000,0,'text','4ddcc6840b93eb4354201da3875659d41fbd78d2e04782f1d65a134d8c09a7c6','https://github.com/vme-im/vme-content/issues/211');
 INSERT INTO item_tags VALUES ('I_kwDOHp_P8c5al207','中二');
 INSERT INTO item_tags VALUES ('I_kwDOHp_P8c5al207','无厘头');
 INSERT INTO item_tags VALUES ('I_kwDOHp_P8c5al207','独白');
@@ -1724,6 +1728,9 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABDnX6xw','恋爱');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABDnZPhA','校园');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABDnZPhA','考试');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABDnZPhA','黑色幽默');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABeiE1tg','八卦');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABeiE1tg','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABeiE1tg','讽刺');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABEWDhbg','卑微');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABEWDhbg','心酸');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABEWDhbg','恋爱');
@@ -1762,4 +1769,7 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdJCXg','角色扮演');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','创业');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','拟人');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','旅行');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','通知');
 COMMIT;
