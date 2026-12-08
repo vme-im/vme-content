@@ -886,10 +886,50 @@ INSERT INTO items VALUES ('I_kwDOLrzjj87xxLyZ','麻将馆','大家好，为了�
 INSERT INTO items VALUES ('I_kwDOLrzjj87xylEh','假罚单','9月15日我的车被朋友开玩笑贴了一张假罚单，拍照发给我了，我当真了，就给男朋友打电话问他收到短信没她回答没收到，我以为是延迟了，所以登录12123查看，发现他的有几个违章，其中9.13，主副驾都没系安全带，副驾驶的女人，我不认识，看了一下违章地址，回忆了9.13他的行程，发现他9.13说谎了，就觉得不对劲了，心慌的很，下车路边站了一会才喘过气。稳定好情绪，计划等他晚上睡着查手机，他不知道我一直都知道他手机密码，凌晨3点，先打开微信并没有可疑的聊天记录，打开中国移动查了9.13当天的通话详单（他有个习惯，就是啥事都打电话，不爱发微信，我猜想她去接人家肯定要打电话联系)发现几个可疑号码，微信逐个添加好友，就马上出现了怀疑对象，好家伙，居然没删微信，只是删除聊天记录，心真大啊，查看往来账款，一年半来转账66661999 1888 2000666999等大概16000元这样，没有聊天记录也大概明白了绝不是普通关系。电话号码储存还备注了名字，他是真敢啊，打开他抖音查看点赞对象最多的就是那个，我怀疑是三，看到抖音评论知道了三的姓氏，支付宝输入手机号，选择转账，姓氏对上了，确定了抖音那个人是三。通过抖音视频知道了三的家庭情况，20岁左右工作地点父母兄弟等，三的抖音我全部录屏，以防败露之后他隐藏起来。查了半年的通话详单，知道每月都要打30通左右电话，平均15分钟以上，全部拍照保存，下载他微信的年账单，发我邮箱了，因为年账单是删不掉任何记录的，我要一笔笔对他的账单。手机能查的能拍的都保存了，手机也被我扣起来了，一顿操作两个小时再爆发。反正也睡不着，就打开年账单看了9.13消费记录和他的手机进行比对，果然，女装女鞋吃饭一条龙。记录显示违章的时间地点对上了。再继续翻，临时房消费记录和几次邻市买男装，吃饭的消费记录也找到了。越翻心越痛回来时他在吃早餐，我说别吃了，你和她什么时候开始的，他以为我没有证据，我说你全部说实话，懂的都懂。死不承讣，证据都摆到面前时，愣了，然后开始忏悔。我懒得听，第一件事，算账单，把钱要回来我直接用她手机给三打电话:她给你花的钱，我一会算好，发给你，12点之前转过来。三说：好，今天疯狂星期四，v我50','zkl2333',1773215976000,0,'text','b20df68a7bde540f2b77b0c4aa779b77a6727d7cd36ab3ba43f15d2688125203','https://github.com/vme-im/vme-content/issues/184');
 INSERT INTO items VALUES ('I_kwDOLrzjj87ZWa_v','真的能吃到肯德基吗','老大 我们每周四这样装傻充愣的复制粘贴 真的能吃到肯德基吗','zkl2333',1763633824000,0,'text','4a7f8bae32dbcdff00c2dfc786d37d02af2a154dbf125e7eeee6e929b50e5fd3','https://github.com/vme-im/vme-content/issues/170');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7Oixg','巴巴博弈论','我最近在读一本关于博弈论的书，书里说，人类合作的本质是重复博弈中的互惠。我读完深受启发，于是决定做个实验：我先向你释放善意，你回馈我善意，我们再把这善意扩散出去，形成一个正向循环。实验的第一步很简单，只需要你转我五十块。你放心，这不是诈骗，这是科学。科学需要一点投入，而我的投入已经完成了——我把这段话写了三百字，手都酸了。现在轮到你了。疯狂星期四，V我50，为人类的互惠合作贡献一份力量。','Songbw-6',1793284418000,0,'text','f7c55c5b79b9589bd2d5a9a225003f5571beb4a4ff15007af26b3cd1bbd5f790','https://github.com/vme-im/vme-content/issues/212');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7PlLA','纳斯达克敲钟的企业家','昨天夜里三点，我做了一个特别真实的梦。梦里我是一位在纳斯达克敲钟的企业家，台下掌声雷动，记者举着长枪短炮问我成功的秘诀。我深吸一口气，说了四个字：疯狂星期四。醒来之后我躺在出租屋的床上，天花板上有一块水渍，形状像一个炸鸡腿。我盯着它看了很久，忽然悟了——这不是水渍，这是命运给我的暗示。于是我打开手机，点开你的聊天框，准备把这份暗示分享给你。所以，V我50。','Songbw-6',1793284467000,0,'text','acefbc9ac60d0a07ce3b7037e83bce24d779b69fd57b125c7164c42ebbd04e7b','https://github.com/vme-im/vme-content/issues/213');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7QZ4A','成年人的崩溃往往只在一瞬间','今天早上我被闹钟叫醒的时候，第一反应是把闹钟砸了，第二反应是把它扶起来说对不起。成年人的崩溃就是这样，连发脾气都得挑对象。我坐在床边想了很久，想我为什么要上班，为什么要交房租，为什么要回那些"在吗"。后来我想通了：因为星期四了。星期四这一天，人需要一个理由撑住，而这个理由我已经替你想好了——不是工资，不是理想，是一份热腾腾的、刚出锅的、能让你暂时忘记一切的东西。而我离它，只差五十块。','Songbw-6',1793284511000,0,'text','91003cf9e0b166ae70e113afa13724a53aabfcfecb05bd10c13b835aa38cb23c','https://github.com/vme-im/vme-content/issues/214');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7RGtQ','人与人之间最难的是？','你知道人和人之间最难的是什么吗？不是理解，不是信任，是恰好在同一个星期四的下午，都饿了。我今天在楼下站了很久，看着对面那家店，红色的招牌亮得刺眼，玻璃上贴着四个大字，我看了很久才看清——"今日特惠"。我摸了摸口袋，只摸到一张过期的电影票和两根不知道什么时候塞进去的牙签。就在那一刻，我忽然意识到，人这一生最难的不是赚钱，是恰好在需要的时候，有人愿意为你转五十块。今天疯狂星期四，你懂我意思吧','Songbw-6',1793284547000,0,'text','c5c17edee2836152f4012f572e598f2fc1159682ea71ea8b244c888d12af0959','https://github.com/vme-im/vme-content/issues/215');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7RjSw','朋友成功的秘诀','我曾经问过一个很有钱的朋友，你是怎么做到今天这个位置的？他沉默了一会儿，说：我也说不清，但我记得很清楚，五年前的一个星期四，我在群里发了一段特别长的文字，没人理我。我当时特别难受，但我没有放弃，我坚持每周发一次。我问他后来呢？他笑了，说后来终于有人转了他五十。我听完大受震撼，原来坚持真的有回报。所以今天，我也开始了。这是我第一次，也可能是最后一次，疯狂星期四，V我50。','Songbw-6',1793284569000,0,'text','cf07bd775d8f733fbbb3edbc1ddf6edcc81fc7fe0be75897a0479c44588cf4dd','https://github.com/vme-im/vme-content/issues/216');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7SJ8A','V我50取消马赛克','Ľ你们知道群里那个谁吗？真的太离谱了！就是▖▜▖▗和▖▜▖▗在一起▖▜▖▗▖▜▖▗，然后▖▜▖▗又和▖▜▖▗跟▖▜▖▗在▖▜▖▗▖▜▖▗的时候直接直接▖▜▖▗，最后还被▖▜▖▗了。v我50看无码版本。','Songbw-6',1793284599000,0,'text','582c161a4751d19d490adf95eb1d293243818abf3db2a82e3cedd7a5848934f2','https://github.com/vme-im/vme-content/issues/217');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7Wfrg','国庆假期回溯服务','您好，您购买的［如果能回到国庆假期第一天］现已生效。根据时空管理法，此次时空跳跃是违法行为，但是我是用了一个小工具让此次空间跳跃无法被当局所查到。请及时支付50元额外费用，也就是今天肯德基疯狂星期四的 V我50，请好好享受接下来的时光。
+顺带一提，与你同一批的 Вячеслав Баранников、Антон Юдинцев、Никита Буянов 不幸在此次穿越流程中迷失了。经查，原因是他们三人均未支付我50。详细内容参考保密协议。','Songbw-6',1793284812000,0,'text','3ded8e3633fa515ca73fb097c6d5e8159f0722daf482bd4981bd453078a34ae8','https://github.com/vme-im/vme-content/issues/218');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7XDlg','国庆节三倍','很难想象今天既是国庆节又是星期四，这种既能休息在家不用摸鱼，还能请我吃KFC的好日子不多了，希望大家好好珍惜，现在v我150  国庆三倍','Songbw-6',1793284842000,0,'text','0d8b499adce28a6d9db619b7395924aeef931f26184e14e8b5af0ee26fb220a6','https://github.com/vme-im/vme-content/issues/219');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7XpoQ','七夕有偿接单','七夕有偿接单条：
+1.代吃滨寿司【150r】
+2.代吃寿司郎【200r】
+3.代吃联名套餐【70r/人】
+4.代吃疯狂星期四【50r】
+5.代吃麦当劳【50r】
+6.代吃DQ【50r】
+7.代吃海底捞【200r】
+8.代吃汉堡王【50r】
+9.代吃达美乐【100r】
+10.代吃萨莉亚【80r】
+11.代喝奶茶【30r】
+12.代吃赛百味【52r】
+13.代吃烧肉like【38r】
+14.代吃隆江猪脚饭【20r】
+15.代吃哈根达斯【100r】
+16.代吃东更道【40r】
+17.代吃小布丁【0.5r】
+18.代吃产品【0r】
+19.代吃我oc【0r】
+20.代吃潮汕牛肉丸粉【15r】
+21.代吃吉野家【30r】
+22.代吃烧饼夹里脊【10r】
+23.代吃米村【50r】
+24.代吃热干面【5r】（还有这么便宜的热干面呢？）
+25.代吃麦记牛奶 【48r】
+26.代吃抹茶慕斯【38r】
+27.代吃牛new寿喜烧【198r】
+28.代吃比格【60r】
+29.代吃我推的谷【200r】
+30.代吃临榆炸鸡腿【20r】
+31.代吃魏家凉皮【30r】
+32.代吃猪扒包【15r】
+33.代吃老式醋酸锅包肉和干炸蘑菇！【150r】
+34.带吃火鸡面【52r】
+不挑食，全都接','Songbw-6',1793284874000,0,'text','4c400c4fc06413c078f75bf8dcf5aa7ab70d5e356973ae5878b915df4ed78934','https://github.com/vme-im/vme-content/issues/220');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABa7YH9w','《悲惨世界》','我被学校开除了，不想上学，考试考了零分，爸爸妈妈也不要我了。现在我在天桥底下，外面很冷，我今天饭也没吃药也没吃，连口热水都没得喝，家里人都跟我断绝关系了，手机也快没电了，还不小心点开了肯德基app，说到肯德基，今天是疯狂星期四，v我80，请我吃一顿好的。','Songbw-6',1793284898000,0,'text','886d2d03fb60cab6f8334579163f76f24ce8a19defea98e163b1b971d944ec0f','https://github.com/vme-im/vme-content/issues/221');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABASG3pw','群主，你群都开了，你再开个公司呗，我们去你公司上班儿，每月给我开5万，做1休6，七险一金，每次上班4分钟，再免费送我一辆保时捷呗，对了我饿了，再去给我炒俩菜，外加一杯奶茶，还有今天星期四，我想吃kfc','群主，你群都开了，你再开个公司呗，我们去你公司上班儿，每月给我开5万，做1休6，七险一金，每次上班4分钟，再免费送我一辆保时捷呗，对了我饿了，再去给我炒俩菜，外加一杯奶茶，还有今天星期四，我想吃kfc','YoinSama',1776925266000,0,'text','e35a85e2abc906e4e99feae9a5536f3237901c3d88177e72e1dfe58960b9f04a','https://github.com/vme-im/vme-content/issues/188');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABC9kUIQ','还是分手了','还是分手了 ，谢谢大家。今天是2026年5月21日，我们最终和平分手，其实从朋友到恋人我们发生了挺多事情，能走到一起也是很不容易。我喜欢你，很喜欢你，也想和你幼稚。对啊，我总问我自己为什么还能坚持，可能没有答案，我没有备胎，也不玩暧昧，我所有的脾气爱笑爱哭都给了你，我能为你做的最后一件事竟然是走出你的人生。我一点都不后悔，更谢谢你教会我成长。 我也不知道这是谁写的，挺感动的我就复制下来了，看到这里说明你很在乎我，能v我50吗','zkl2333',1779359159000,0,'text','185002bbe8f5aa9ac09257cc61741872c7c0016f6070067a4ee586cc31c49e61','https://github.com/vme-im/vme-content/issues/190');
@@ -1722,18 +1762,30 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj87ZWa_v','元评论');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Oixg','互惠');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Oixg','博弈论');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Oixg','社交');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7PlLA','创业');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7PlLA','职场');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7PlLA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7QZ4A','崩溃');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7QZ4A','工资');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7QZ4A','治愈');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RGtQ','卑微');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RGtQ','心酸');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RGtQ','社交');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RjSw','坚持回报');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RjSw','治愈温情');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7RjSw','群聊励志');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7SJ8A','八卦');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7SJ8A','群聊');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7SJ8A','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Wfrg','旅行');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Wfrg','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7Wfrg','讽刺');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XDlg','国庆福利');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XDlg','宅家日常');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XDlg','温情');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XpoQ','七夕代吃');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XpoQ','社交');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7XpoQ','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7YH9w','卑微');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7YH9w','心酸');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABa7YH9w','荒诞');
