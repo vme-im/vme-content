@@ -3,6 +3,10 @@ name: 创建数据
 on:
   workflow_dispatch:
 
+concurrency:
+  group: create-data-main
+  cancel-in-progress: false
+
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
@@ -26,6 +30,7 @@ jobs:
           cd actions_scripts
           npm ci
       - name: 运行脚本
+        id: create_data
         run: |
           cd actions_scripts
           npx tsx src/createData.ts
@@ -36,7 +41,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
       - name: 刷新 jsDelivr 缓存
         # vme-app 生产走 jsDelivr CDN 拉 snapshot.sql，@main 默认 12h 缓存；
-        # push 完主动 purge 一次，秒级生效。无 push 时打同 URL 也是幂等的
-        if: always()
+        # 仅在脚本成功且确实推送了新提交后主动 purge 一次，避免失败或无变更时反复请求触发限流。
+        if: success() && steps.create_data.outputs.pushed == 'true'
         run: |
           curl -sS -m 10 "https://purge.jsdelivr.net/gh/vme-im/vme-content@main/data/snapshot.sql" || true
