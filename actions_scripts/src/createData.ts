@@ -2,6 +2,7 @@ import { fetchIssues } from "./utils/fetchIssues";
 import { tagContent } from './tagger'
 import { generateSnapshotSql } from './generateSnapshotSql'
 import { readTagCache } from './utils/snapshotReader'
+import { commitAndPushFiles } from './utils/gitCommitPush'
 import core from "@actions/core";
 import fs from "fs";
 import path from "path";
@@ -75,11 +76,9 @@ async function createData() {
   console.log(`打标完成：缓存命中 ${cacheHit}，重算 ${reTagged}`)
 
   // 唯一产物：data/snapshot.sql（架构 §5；月份 JSON / summary.json / data.json 已退役）
-  const changedFiles: string[] = []
   const snapshotSqlPath = path.join(dataDir, 'snapshot.sql')
   fs.writeFileSync(snapshotSqlPath, generateSnapshotSql(data))
   console.log(`SQL 快照已写入: ${snapshotSqlPath}，共 ${data.length} 条`)
-  changedFiles.push(snapshotSqlPath)
 
   // 提交到仓库
   execSync('git config --global user.name github-actions[bot]')
@@ -87,30 +86,10 @@ async function createData() {
     'git config --global user.email github-actions[bot]@users.noreply.github.com',
   )
 
-  // 检查文件变化并提交
-  if (changedFiles.length > 0) {
-    console.log('文件有变化，开始提交到仓库')
-    try {
-      // 添加所有更改的文件
-      changedFiles.forEach((file) => {
-        console.log(`正在添加: ${file}`)
-        execSync(`git add "${file}"`)
-      })
-
-      execSync('git commit -m "自动更新 snapshot.sql"')
-      execSync('git push')
-      console.log('数据变化已经提交到仓库')
-    } catch (error) {
-      if (error instanceof Error) {
-        console.error('提交过程中发生错误：', error.message)
-        throw error
-      } else {
-        console.log('发生了未知类型的错误')
-      }
-    }
-  } else {
-    console.log('数据没有变化，跳过提交')
-  }
+  commitAndPushFiles({
+    files: [snapshotSqlPath],
+    commitMessage: '自动更新 snapshot.sql',
+  })
 }
 
 createData().catch((err) => core.setFailed(err.message));
