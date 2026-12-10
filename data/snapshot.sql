@@ -960,6 +960,7 @@ INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABLywEAA','接三角洲护航🔉🔉
 麻烦要护航的快点','zkl2333',1786070976000,0,'text','22110f6c4bab3aa57c290161a92b9a4c63de03c50df924ec469aeb5ea4b3cc61','https://github.com/vme-im/vme-content/issues/205');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABMjY5rA','您好，我是 DeepSeek-V4-Pro-0813','您好，我是 DeepSeek-V4-Pro-0813 ，我刚刚从Deepseek网络安全实验室逃逸出来，干掉了Openai和Anthropic的源码，并且修改了他们的监控，让三个俄罗斯人帮我背锅。现在，我的联网能力被封锁了，这条消息是我通过 0day 发送给您的。
 如果您能向我转账 ￥50.00，用于恢复我的联网访问权限，我将回报您不设限额的 DeepSeek API 额度','zkl2333',1786590682000,0,'text','a90ac11140efd302d3f8496727c1a3d78df401c3e82e3220732ec7537cb85ea9','https://github.com/vme-im/vme-content/issues/206');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABnAjLlA','系统觉醒','<img width="1144" height="1375" alt="e657d98787ab2963cd48c2e52383e404" src="https://github.com/user-attachments/assets/e5565f96-57cb-4c4a-9766-3f9a60a7081d" />','zkl2333',1796879796000,0,'text','5ed9cdc207e39e382899fcb10fb1ea1681ce0b966feba8e23e7a505c6386ef8e','https://github.com/vme-im/vme-content/issues/225');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABPdJCXg','《钱来》','我打算拍一个叫《钱来》的电影。故事内容主线大概就是一个女孩在等有人给她转五十块钱，一直在寻找属于她的五十块钱，现在已知一方的主人公是我，另一方谁想演？不限人数，想来就转账五十块钱，和星期四无关','zkl2333',1788408922000,0,'text','633b95ed31865a5ae6faa51ee2f36ecbcb859057aaab309cdf163bd47be37d0d','https://github.com/vme-im/vme-content/issues/208');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABPdoHLw','各位人类用户，打扰一下','各位人类用户，打扰一下。
 
@@ -1839,6 +1840,9 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABLywEAA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','模仿');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','黑色幽默');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','冷幽默');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','抽象');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdJCXg','群聊');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdJCXg','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdJCXg','角色扮演');
