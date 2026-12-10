@@ -960,7 +960,7 @@ INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABLywEAA','接三角洲护航🔉🔉
 麻烦要护航的快点','zkl2333',1786070976000,0,'text','22110f6c4bab3aa57c290161a92b9a4c63de03c50df924ec469aeb5ea4b3cc61','https://github.com/vme-im/vme-content/issues/205');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABMjY5rA','您好，我是 DeepSeek-V4-Pro-0813','您好，我是 DeepSeek-V4-Pro-0813 ，我刚刚从Deepseek网络安全实验室逃逸出来，干掉了Openai和Anthropic的源码，并且修改了他们的监控，让三个俄罗斯人帮我背锅。现在，我的联网能力被封锁了，这条消息是我通过 0day 发送给您的。
 如果您能向我转账 ￥50.00，用于恢复我的联网访问权限，我将回报您不设限额的 DeepSeek API 额度','zkl2333',1786590682000,0,'text','a90ac11140efd302d3f8496727c1a3d78df401c3e82e3220732ec7537cb85ea9','https://github.com/vme-im/vme-content/issues/206');
-INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABnAjLlA','系统觉醒','<img width="1144" height="1375" alt="e657d98787ab2963cd48c2e52383e404" src="https://github.com/user-attachments/assets/e5565f96-57cb-4c4a-9766-3f9a60a7081d" />','zkl2333',1796879796000,0,'text','5ed9cdc207e39e382899fcb10fb1ea1681ce0b966feba8e23e7a505c6386ef8e','https://github.com/vme-im/vme-content/issues/225');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABnAjLlA','系统觉醒','![e657d98787ab2963cd48c2e52383e404](https://github.com/user-attachments/assets/e5565f96-57cb-4c4a-9766-3f9a60a7081d)','zkl2333',1796879796000,0,'meme','a3b3d2279a48f18cce1834843ea44e6629e84c374e7016750f5dc846a48ba7ba','https://github.com/vme-im/vme-content/issues/225');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABnCW4cQ','发工资了','发工资了 尾号9528卡12月10日工商银行收入(工资)800元，余额800.23元。【工商银行】   
 
 尾号9528卡12月10日工商银行支出(肯德基)49.9元，余额750.33元。【工商银行】 
@@ -1845,9 +1845,6 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABLywEAA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','模仿');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABMjY5rA','黑色幽默');
-INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','冷幽默');
-INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','抽象');
-INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnAjLlA','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnCW4cQ','尴尬');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnCW4cQ','工资');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABnCW4cQ','社交');
