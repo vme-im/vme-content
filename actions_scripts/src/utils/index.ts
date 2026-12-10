@@ -1,23 +1,15 @@
 import github from '@actions/github'
 import { IssueNode } from './fetchIssues'
+import { extractImageUrls, extractText } from './markdownImages'
 import { removeSeparator } from './removeSeparator'
 import { readSnapshotIssues } from './snapshotReader'
 
-// 从 issue body 中提取图片 URL
-export function extractImageUrls(body: string): string[] {
-  const regex = /!\[.*?\]\((https?:\/\/[^\s)]+)\)/g
-  const urls: string[] = []
-  let match
-  while ((match = regex.exec(body)) !== null) {
-    urls.push(match[1])
-  }
-  return urls
-}
-
-// 从 issue body 中提取纯文本（移除图片 Markdown）
-export function extractText(body: string): string {
-  return body.replace(/!\[.*?\]\(https?:\/\/[^\s)]+\)/g, '').trim()
-}
+export {
+  normalizeIssueBody,
+  extractImageUrls,
+  extractText,
+  hasImage,
+} from './markdownImages'
 
 // 获取 Octokit 实例
 export function getOctokit() {

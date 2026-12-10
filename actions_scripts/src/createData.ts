@@ -2,6 +2,7 @@ import { fetchIssues } from "./utils/fetchIssues";
 import { tagContent } from './tagger'
 import { generateSnapshotSql } from './generateSnapshotSql'
 import { readTagCache } from './utils/snapshotReader'
+import { normalizeIssueBody } from './utils/markdownImages'
 import { commitAndPushFiles } from './utils/gitCommitPush'
 import core from "@actions/core";
 import fs from "fs";
@@ -52,7 +53,11 @@ async function createData() {
     : []
 
   const data: any[] = [
-    ...liveItems.map((it) => ({ ...it, sourceRepo: 'vme-im/vme-content' })),
+    ...liveItems.map((it) => ({
+      ...it,
+      body: normalizeIssueBody(it.body || ''),
+      sourceRepo: 'vme-im/vme-content',
+    })),
     ...archived.map((it: any) => ({ reactionsCount: 0, ...it })),
   ]
 

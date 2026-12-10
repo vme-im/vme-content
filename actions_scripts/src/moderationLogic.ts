@@ -2,6 +2,8 @@ import {
   addCommentToIssue,
   addLabelsToIssue,
   closeIssue,
+  extractImageUrls,
+  extractText,
   findSimilarIssue,
   getIssueId,
   getIssueLabels,
@@ -40,22 +42,6 @@ export interface ModerationResult {
 type ModerationInput =
   | { type: 'text'; text: string }
   | { type: 'image_url'; image_url: { url: string } }
-
-// 从 Issue body 中提取图片 URL
-function extractImageUrls(body: string): string[] {
-  const regex = /!\[.*?\]\((https?:\/\/[^\s)]+)\)/g
-  const urls: string[] = []
-  let match
-  while ((match = regex.exec(body)) !== null) {
-    urls.push(match[1])
-  }
-  return urls
-}
-
-// 从 Issue body 中提取纯文本（移除图片 Markdown）
-function extractText(body: string): string {
-  return body.replace(/!\[.*?\]\(https?:\/\/[^\s)]+\)/g, '').trim()
-}
 
 // 调用 OpenAI Moderation API（支持多模态）
 async function callModerationApi(inputs: ModerationInput[]): Promise<{

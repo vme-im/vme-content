@@ -12,15 +12,20 @@ jest.mock('@actions/core', () => ({
   setFailed: jest.fn(),
 }))
 jest.mock('@actions/github')
-jest.mock('./utils', () => ({
-  addCommentToIssue: jest.fn(),
-  addLabelsToIssue: jest.fn(),
-  closeIssue: jest.fn(),
-  findSimilarIssue: jest.fn(),
-  dispatchWorkflow: jest.fn(),
-  getIssueLabels: jest.fn(),
-  getIssueId: jest.fn().mockResolvedValue('test-issue-id'),
-}))
+jest.mock('./utils', () => {
+  const actual = jest.requireActual('./utils')
+  return {
+    extractImageUrls: actual.extractImageUrls,
+    extractText: actual.extractText,
+    addCommentToIssue: jest.fn(),
+    addLabelsToIssue: jest.fn(),
+    closeIssue: jest.fn(),
+    findSimilarIssue: jest.fn(),
+    dispatchWorkflow: jest.fn(),
+    getIssueLabels: jest.fn(),
+    getIssueId: jest.fn().mockResolvedValue('test-issue-id'),
+  }
+})
 jest.mock('@actions/github', () => ({
   context: {
     issue: {

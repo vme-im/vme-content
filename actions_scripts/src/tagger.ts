@@ -12,6 +12,7 @@
 // 本文件是 vme 项目的唯一标签真相来源。
 
 import { createHash } from 'node:crypto'
+import { extractText } from './utils/markdownImages'
 
 // bump 此版本号即让全部文案在下一轮重打标
 export const TAG_PROMPT_VERSION = 1
@@ -41,9 +42,7 @@ const FALLBACK_TAG = '其他'
 
 /** 去掉疯四结尾套话、图片链接、多余空白 */
 export function preprocessContent(title: string, body: string): string {
-  let text = `${title}\n\n${body}`.slice(0, 6000)
-  // 去掉 markdown 图片
-  text = text.replace(/!\[.*?\]\(.*?\)/g, '')
+  let text = extractText(`${title}\n\n${body}`).slice(0, 6000)
   // 去掉疯四结尾套话（贪婪匹配到末尾）
   text = text.replace(/[，,。！!？?\s\n]*(今天是?|因为)?(肯德基|KFC)?疯狂星期四[\s\S]*$/i, '')
   // 去掉散落的 V我50 / vivo50 / V50 等变体
@@ -55,8 +54,7 @@ export function preprocessContent(title: string, body: string): string {
 
 /** 检测是否为纯图片内容（无实质文字） */
 export function isImageOnly(title: string, body: string): boolean {
-  const textContent = `${title}\n${body}`
-    .replace(/!\[.*?\]\(.*?\)/g, '')
+  const textContent = extractText(`${title}\n${body}`)
     .replace(/https?:\/\/\S+/g, '')
     .trim()
   return textContent.length < 10

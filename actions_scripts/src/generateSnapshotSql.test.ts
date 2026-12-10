@@ -64,16 +64,32 @@ describe('generateSnapshotSql', () => {
     expect(sql).toContain(`,${expected},`)
   })
 
-  it('detectType：含 markdown 图片为 meme，否则 text', () => {
+  it('detectType：含 markdown 或 HTML <img> 图片为 meme，否则 text，且写入前归一化 body', () => {
     const sql = generateSnapshotSql([
       mkItem({ id: 'a', body: 'plain text' }),
       mkItem({ id: 'b', body: '![](https://x.png) caption' }),
+      mkItem({
+        id: 'c',
+        body: '<img width="1144" height="1375" alt="e657d98787ab2963cd48c2e52383e404" src="https://github.com/user-attachments/assets/e5565f96-57cb-4c4a-9766-3f9a60a7081d" />',
+      }),
+      mkItem({
+        id: 'd',
+        body: '<img src="data:image/png;base64,AAA" alt="unsafe" />',
+      }),
     ])
     const lines = sql.split('\n')
     const lineA = lines.find((l) => l.startsWith("INSERT INTO items VALUES ('a',"))
     const lineB = lines.find((l) => l.startsWith("INSERT INTO items VALUES ('b',"))
+    const lineC = lines.find((l) => l.startsWith("INSERT INTO items VALUES ('c',"))
+    const lineD = lines.find((l) => l.startsWith("INSERT INTO items VALUES ('d',"))
     expect(lineA).toMatch(/,'text','',''\);$/)
     expect(lineB).toMatch(/,'meme','',''\);$/)
+    expect(lineC).toContain(
+      "'![e657d98787ab2963cd48c2e52383e404](https://github.com/user-attachments/assets/e5565f96-57cb-4c4a-9766-3f9a60a7081d)'",
+    )
+    expect(lineC).toMatch(/,'meme','',''\);$/)
+    expect(lineD).toContain("'<img src=\"data:image/png;base64,AAA\" alt=\"unsafe\" />'")
+    expect(lineD).toMatch(/,'text','',''\);$/)
   })
 
   it('item_tags 用单独表，按 (item_id, tag) 稳定排序', () => {

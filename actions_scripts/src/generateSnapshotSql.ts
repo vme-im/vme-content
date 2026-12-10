@@ -5,6 +5,8 @@
 // - 由 vme-app 端 SqlSnapshotProvider 用 sql.js 装载
 // - 与 vme-app SnapshotProvider.detectType 保持等价（!\[\]\(\) 即 meme）
 
+import { hasImage, normalizeIssueBody } from './utils/markdownImages'
+
 export interface SnapshotItem {
   id: string
   title?: string
@@ -27,7 +29,7 @@ function escSqlString(s: string): string {
 }
 
 function detectType(body: string): 'text' | 'meme' {
-  return /!\[.*?\]\(.*?\)/.test(body || '') ? 'meme' : 'text'
+  return hasImage(body) ? 'meme' : 'text'
 }
 
 const SCHEMA_LINES: string[] = [
@@ -70,7 +72,7 @@ export function generateSnapshotSql(items: SnapshotItem[]): string {
   for (const it of sortedItems) {
     const id = it.id
     const title = it.title || ''
-    const body = it.body || ''
+    const body = normalizeIssueBody(it.body || '')
     const author = it.author?.username || 'unknown'
     const createdMs = new Date(it.createdAt).getTime() || 0
     const reactions = it.reactionsCount ?? 0
