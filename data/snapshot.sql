@@ -1013,6 +1013,14 @@ Kentucky Fried Compute。
 今天星期四。
 
 V我50，给 GPT-6-Astra 续一小时文明。','zkl2333',1788413325000,0,'text','65150d75a965174ef2bfa467c18a6c2dafd22a0281034631279dd0ca004393eb','https://github.com/vme-im/vme-content/issues/209');
+INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABpW0g-A','命运的齿轮','2010年，你投资了一个叫雷军的小老板；
+2012年， 你在朋友怂恿下买了10个比特币；
+2014年，你玩csgo时购入60张泰坦贴纸；
+2019年，你盘下了一个亏损的口罩厂；
+2022年，你买了1000股英伟达股票；
+2024年，你网购了80条DDR5 64GB内存；
+2026年，12月17日你无意中资助了我50元；
+从此，你命运的齿轮开始吱吱转动。','zkl2333',1797485041000,0,'text','4c3bbbf6284abeed2f87529ac8ca4eb206fa1960da91a7b86964ec15ad8f8128','https://github.com/vme-im/vme-content/issues/227');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABS6q7rA','肯打鸡宗门','![](https://r2.vme.im/memes/1790233121764-556d81d535a4.jpg)','zkl2333',1790233123000,0,'meme','a2423df2d7446938542d0805fb94d349d92e2f2fe41e532b8beb2861db1af810','https://github.com/vme-im/vme-content/issues/210');
 INSERT INTO items VALUES ('I_kwDOLrzjj88AAAABVwViiw','您好，您于10月7日晚23点59分购买的［如果能回到国庆假期前一天］已被紧急拦停','您好，您于10月7日晚23点59分购买的［如果能回到国庆假期前一天］已被紧急拦停。
 根据时空管理法，此次时空跳跃是违法行为，且已被时空管理局发现并制止。请于10月8日时向本管理者缴纳50元罚金，谢谢合作。
@@ -1854,6 +1862,9 @@ INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdJCXg','角色扮演');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','创业');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','拟人');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABPdoHLw','荒诞');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABpW0g-A','无奈');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABpW0g-A','清单');
+INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABpW0g-A','理财');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','旅行');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','荒诞');
 INSERT INTO item_tags VALUES ('I_kwDOLrzjj88AAAABVwViiw','通知');
